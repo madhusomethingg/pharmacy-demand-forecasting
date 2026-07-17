@@ -1,4 +1,4 @@
-# Pharmacy Demand Forecasting
+# Pharmacy Demand Forecasting and Inventory Risk Platform
 
 Predicts 30-day medication demand for every pharmacy, benchmarks 5 forecasting
 models against each other, and surfaces the results (forecasts, confidence
