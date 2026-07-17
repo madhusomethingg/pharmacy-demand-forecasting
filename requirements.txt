@@ -1,0 +1,16 @@
+pandas==3.0.3
+numpy==2.4.6
+pyarrow==24.0.0
+scikit-learn==1.9.0
+xgboost==3.2.0
+lightgbm==4.6.0
+holidays==0.100
+prophet==1.3.0
+cmdstanpy==1.3.0
+torch==2.13.0
+pytorch-forecasting==1.8.0
+lightning==2.6.5
+pytorch-lightning==2.6.5
+streamlit==1.59.2
+plotly==6.9.0
+matplotlib==3.11.0
